@@ -29,7 +29,7 @@ namespace AntiAfkKick_Dalamud
         }
 
         public AntiAfkKick(IDalamudPluginInterface pluginInterface)
-        {
+        { TcMenu.Init(pluginInterface);
             pluginInterface.Create<Svc>();
             Svc.Commands.AddHandler("/aak", new(OnCommand) { ShowInHelp = false });
             BeginWork();

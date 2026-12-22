@@ -1,0 +1,16 @@
+{
+  "project": "AntiAfkKick-Dalamud",
+  "hook": {
+    "file": "AntiAfkKick-Dalamud/AntiAfkKick.cs",
+    "after": "public AntiAfkKick(IDalamudPluginInterface pluginInterface)\n        {",
+    "expr": "pluginInterface"
+  },
+  "Punchline": {
+    "en": "A Dalamud plugin for preventing being auto-kicked from FFXIV due to inactivity. Install and forget, no config needed.",
+    "zh": "避免因長時間未操作而被踢出遊戲。安裝後即可使用，不需要設定。"
+  },
+  "Description": {
+    "en": "A Dalamud plugin for preventing being auto-kicked from FFXIV due to inactivity. Install and forget, no config needed.",
+    "zh": "避免因長時間未操作而被踢出遊戲。安裝後即可使用，不需要設定。"
+  }
+}
